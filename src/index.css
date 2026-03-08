@@ -1,0 +1,382 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  color: #111827;
+  background: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 25%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  color: #111827;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1,
+.auth-card h1,
+.card h2,
+.card h3,
+.card p {
+  margin-top: 0;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(209, 213, 219, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  padding: 2rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.field span {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.field input {
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  background: #fff;
+  padding: 0.85rem 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.primary-button,
+.ghost-button,
+.segment-button {
+  border: none;
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease,
+    background 0.15s ease;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+}
+
+.inline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ghost-button {
+  background: #fff;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.primary-button:hover,
+.ghost-button:hover,
+.segment-button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+  transform: none;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #2563eb;
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.subtle-text {
+  color: #6b7280;
+}
+
+.error-text {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.success-text {
+  color: #047857;
+  font-weight: 700;
+}
+
+.warning-text {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.demo-box {
+  background: #eff6ff;
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+.demo-box p {
+  margin-bottom: 0.35rem;
+}
+
+.demo-box span {
+  font-weight: 700;
+}
+
+.header-actions,
+.segmented-control,
+.toolbar-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toolbar-row {
+  justify-content: space-between;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.segmented-control {
+  background: #eef2ff;
+  padding: 0.35rem;
+  border-radius: 16px;
+}
+
+.segment-button {
+  background: transparent;
+  color: #374151;
+}
+
+.segment-button.active {
+  background: #fff;
+  color: #111827;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.09);
+}
+
+.stats-grid,
+.session-grid,
+.detail-grid,
+.device-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-bottom: 1.25rem;
+}
+
+.stat-card,
+.detail-card {
+  padding: 1.25rem;
+}
+
+.stat-card span {
+  color: #6b7280;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 2rem;
+  margin-top: 0.35rem;
+}
+
+.session-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.session-card {
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.session-card-top,
+.session-card-footer,
+.section-heading,
+.roster-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.badge,
+.muted-chip {
+  display: inline-flex;
+  width: fit-content;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.badge {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.muted-chip {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.detail-grid,
+.device-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.detail-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.detail-list dt {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+}
+
+.detail-list dd {
+  margin: 0.35rem 0 0;
+  font-weight: 600;
+}
+
+.roster-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.roster-row {
+  padding: 0.95rem 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+.roster-row:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.qr-section {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.qr-card {
+  display: grid;
+  justify-items: center;
+  gap: 0.85rem;
+}
+
+.qr-card svg {
+  background: #fff;
+  border-radius: 18px;
+  padding: 0.85rem;
+  box-shadow: inset 0 0 0 1px #e5e7eb;
+}
+
+.qr-caption {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.info-list {
+  padding-left: 1.25rem;
+  color: #374151;
+}
+
+.empty-state {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 700px) {
+  .app-header,
+  .session-card-top,
+  .session-card-footer,
+  .section-heading,
+  .roster-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .header-actions button {
+    flex: 1;
+  }
+}
